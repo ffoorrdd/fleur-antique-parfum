@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Флёр Антик — Элитный парфюмерный бутик</title>
+  <meta name="description" content="Женский парфюмерный бутик в духе античности и ар-нуво: редкие ароматы, разлив, индивидуальное создание композиций и тестовый набор." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Шапка бутика -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a href="#top" class="brand">
+        <span class="brand__script">Флёр Антик</span>
+        <span class="brand__sub">Парфюмерный дом</span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация бутика">
+        <a href="#collection" class="nav__link">Ассортимент и разлив</a>
+        <a href="#bespoke" class="nav__link">Создать аромат</a>
+        <a href="#discovery" class="nav__link">Тестовый набор</a>
+        <a href="#atelier" class="nav__link">Бутик</a>
+        <a href="#order" class="nav__link nav__link--cta">Заказать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="script-eyebrow anim-up" style="--delay: 0ms">Элитный женский бутик парфюмерии</p>
+
+          <h1 class="hero__title anim-up" style="--delay: 70ms">
+            АРОМАТЫ ВНЕ ВРЕМЕНИ
+            <span class="hero__title-italic">из хрусталя и цветов</span>
+          </h1>
+
+          <p class="hero__lead anim-up" style="--delay: 140ms">
+            Камерное собрание редких женских духов, винтажных флаконов, фарфора и&nbsp;живых ботанических экстрактов. У&nbsp;нас можно выбрать готовый аромат на&nbsp;разлив или создать собственный парфюм по&nbsp;индивидуальной формуле.
+          </p>
+
+          <div class="hero__actions anim-up" style="--delay: 210ms">
+            <a href="#bespoke" class="btn btn--dark">Создать свой аромат</a>
+            <a href="#discovery" class="btn btn--outline">Тестовый набор</a>
+          </div>
+
+          <div class="hero__highlights anim-up" style="--delay: 270ms">
+            <span>Разлив от 10 мл</span>
+            <span>Индивидуальный заказ</span>
+            <span>Хрустальные флаконы</span>
+          </div>
+        </div>
+
+        <!-- Арочная витрина с главным флаконом -->
+        <div class="hero__showcase">
+          <div class="arch-back" data-mouse-parallax="12" aria-hidden="true"></div>
+          <figure class="arch-frame" data-mouse-parallax="-7">
+            <div class="arch-frame__media reveal-box">
+              <img
+                src="assets/hero-perfume.jpg"
+                alt="Винтажный хрустальный флакон парфюма на мраморе с белыми цветами и цитрусом"
+                width="1024"
+                height="576"
+              />
+            </div>
+            <figcaption class="arch-glass-label">
+              <span class="arch-glass-label__script">Кюве Нероли</span>
+              <span>Хрусталь · Золотой бутон · Амбра</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Уникальный ассортимент: флаконы, цветы-источники и выбор объёма разлива -->
+    <section id="collection" class="collection">
+      <div class="container">
+        <div class="section-head anim-up">
+          <div>
+            <p class="script-eyebrow">Цветы, флаконы и разлив</p>
+            <h2 class="section-title">Уникальный ассортимент</h2>
+          </div>
+          <p class="section-note">
+            Каждая композиция показана рядом с&nbsp;растением-источником и&nbsp;винтажным флаконом. Выберите удобный объём разлива и&nbsp;оформите заказ.
+          </p>
+        </div>
+
+        <div class="perfume-grid">
+          <!-- Карточка 1: Роза -->
+          <article class="perfume-card anim-up" style="--delay: 0ms" data-product="Дамасская роза и шёлк">
+            <div class="perfume-card__media">
+              <div class="botanical-frame reveal-box">
+                <img src="assets/rose-redoute.jpg" alt="Ботаническая иллюстрация дамасской розы" loading="lazy" />
+              </div>
+              <div class="flacon-medallion" title="Винтажный хрустальный флакон">
+                <img src="assets/crystal-met.jpg" alt="Антикварный хрустальный флакон с серебряным верхом" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="perfume-card__body">
+              <h3 class="perfume-card__script">Роза де Сент</h3>
+              <p class="perfume-card__subtitle">Дамасская роза · Белый пион · Мускус</p>
+              <p class="perfume-card__desc">
+                Тонкий цветочный букет из майских лепестков и утренней росы в хрустальном графине с серебряной цепью.
+              </p>
+
+              <div class="volume-picker" role="group" aria-label="Выбор объёма разлива">
+                <button type="button" class="vol-btn is-active" data-vol="10 мл (разлив)" data-price="3 900 ₽">10 мл</button>
+                <button type="button" class="vol-btn" data-vol="30 мл (разлив)" data-price="9 400 ₽">30 мл</button>
+                <button type="button" class="vol-btn" data-vol="50 мл (флакон)" data-price="14 800 ₽">50 мл</button>
+              </div>
+
+              <div class="perfume-card__foot">
+                <span class="perfume-price">3 900 ₽</span>
+                <button type="button" class="btn btn--dark btn--sm js-order-btn">Заказать</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 2: Жасмин -->
+          <article class="perfume-card anim-up" style="--delay: 80ms" data-product="Белый жасмин и амбра">
+            <div class="perfume-card__media">
+              <div class="botanical-frame reveal-box">
+                <img src="assets/jasmine-1787.jpg" alt="Ботаническая иллюстрация белого жасмина" loading="lazy" />
+              </div>
+              <div class="flacon-medallion" title="Чешский резной хрусталь">
+                <img src="assets/crystal-czech.jpg" alt="Винтажный хрустальный флакон с цветочным стоппером" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="perfume-card__body">
+              <h3 class="perfume-card__script">Жасмин Ноктюрн</h3>
+              <p class="perfume-card__subtitle">Королевский жасмин · Нероли · Ваниль</p>
+              <p class="perfume-card__desc">
+                Чувственное белое цветение с тёплым ванильно-медовым шлейфом, вдохновлённое резным богемским стеклом.
+              </p>
+
+              <div class="volume-picker" role="group" aria-label="Выбор объёма разлива">
+                <button type="button" class="vol-btn is-active" data-vol="10 мл (разлив)" data-price="4 200 ₽">10 мл</button>
+                <button type="button" class="vol-btn" data-vol="30 мл (разлив)" data-price="10 200 ₽">30 мл</button>
+                <button type="button" class="vol-btn" data-vol="50 мл (флакон)" data-price="16 000 ₽">50 мл</button>
+              </div>
+
+              <div class="perfume-card__foot">
+                <span class="perfume-price">4 200 ₽</span>
+                <button type="button" class="btn btn--dark btn--sm js-order-btn">Заказать</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 3: Ирис -->
+          <article class="perfume-card anim-up" style="--delay: 160ms" data-product="Флорентийский ирис и пудра">
+            <div class="perfume-card__media">
+              <div class="botanical-frame reveal-box">
+                <img src="assets/iris-botanical.jpg" alt="Акварельная иллюстрация голубого ириса" loading="lazy" />
+              </div>
+              <div class="flacon-medallion" title="Гранёный флакон коллекции">
+                <img src="assets/hero-perfume.jpg" alt="Гранёный стеклянный флакон на травертине" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="perfume-card__body">
+              <h3 class="perfume-card__script">Ирис Антик</h3>
+              <p class="perfume-card__subtitle">Корень ириса · Бергамот · Кедр</p>
+              <p class="perfume-card__desc">
+                Пудровая аристократичная композиция из выдержанного корня ириса, прохладного мрамора и мягкой сандаловой базы.
+              </p>
+
+              <div class="volume-picker" role="group" aria-label="Выбор объёма разлива">
+                <button type="button" class="vol-btn is-active" data-vol="10 мл (разлив)" data-price="4 500 ₽">10 мл</button>
+                <button type="button" class="vol-btn" data-vol="30 мл (разлив)" data-price="11 000 ₽">30 мл</button>
+                <button type="button" class="vol-btn" data-vol="50 мл (флакон)" data-price="17 500 ₽">50 мл</button>
+              </div>
+
+              <div class="perfume-card__foot">
+                <span class="perfume-price">4 500 ₽</span>
+                <button type="button" class="btn btn--dark btn--sm js-order-btn">Заказать</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Конструктор: Создание собственного аромата из композиций дома -->
+    <section id="bespoke" class="bespoke">
+      <div class="container bespoke__grid">
+        <div class="bespoke__controls anim-up">
+          <p class="script-eyebrow script-eyebrow--light">Индивидуальная композиция</p>
+          <h2 class="section-title section-title--light">Создайте свой собственный аромат</h2>
+          <p class="bespoke__lead">
+            Соберите персональный эликсир из&nbsp;чистых нот нашего собрания. Парфюмер смешает формулу вручную и&nbsp;нальёт её&nbsp;в&nbsp;выбранный вами флакон.
+          </p>
+
+          <div class="builder-groups">
+            <div class="builder-group">
+              <span class="builder-group__label">1. Верхняя нота (первое впечатление)</span>
+              <div class="chip-row" data-slot="top">
+                <button type="button" class="chip is-active" data-value="Сицилийский бергамот">Сицилийский бергамот</button>
+                <button type="button" class="chip" data-value="Белый персик">Белый персик</button>
+                <button type="button" class="chip" data-value="Цвет апельсина">Цвет апельсина</button>
+              </div>
+            </div>
+
+            <div class="builder-group">
+              <span class="builder-group__label">2. Сердце аромата (цветочный характер)</span>
+              <div class="chip-row" data-slot="heart">
+                <button type="button" class="chip is-active" data-value="Дамасская роза">Дамасская роза</button>
+                <button type="button" class="chip" data-value="Ночной жасмин">Ночной жасмин</button>
+                <button type="button" class="chip" data-value="Флорентийский ирис">Флорентийский ирис</button>
+              </div>
+            </div>
+
+            <div class="builder-group">
+              <span class="builder-group__label">3. База и шлейф (глубина звучания)</span>
+              <div class="chip-row" data-slot="base">
+                <button type="button" class="chip is-active" data-value="Бурбонская ваниль и амбра">Бурбонская ваниль и амбра</button>
+                <button type="button" class="chip" data-value="Белый мускус и сандал">Белый мускус и сандал</button>
+                <button type="button" class="chip" data-value="Кедр и золотой мёд">Кедр и золотой мёд</button>
+              </div>
+            </div>
+
+            <div class="builder-group">
+              <span class="builder-group__label">4. Сосуд и объём разлива</span>
+              <div class="chip-row" data-slot="vessel">
+                <button type="button" class="chip is-active" data-value="Хрустальный флакон · 30 мл">Хрусталь · 30 мл</button>
+                <button type="button" class="chip" data-value="Винтажный графин · 50 мл">Винтажный графин · 50 мл</button>
+                <button type="button" class="chip" data-value="Фарфоровый атомайзер · 15 мл">Фарфор · 15 мл</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Итоговая карточка-рецепт -->
+        <aside class="formula-card anim-up" style="--delay: 110ms">
+          <div class="formula-card__inner">
+            <p class="formula-card__script">Ваша формула</p>
+            <h3 class="formula-card__title">Персональный эликсир</h3>
+
+            <dl class="formula-list">
+              <div>
+                <dt>Верх</dt>
+                <dd id="summary-top">Сицилийский бергамот</dd>
+              </div>
+              <div>
+                <dt>Сердце</dt>
+                <dd id="summary-heart">Дамасская роза</dd>
+              </div>
+              <div>
+                <dt>Шлейф</dt>
+                <dd id="summary-base">Бурбонская ваниль и амбра</dd>
+              </div>
+              <div>
+                <dt>Исполнение</dt>
+                <dd id="summary-vessel">Хрустальный флакон · 30 мл</dd>
+              </div>
+            </dl>
+
+            <div class="formula-card__footer">
+              <div>
+                <span class="formula-note">Срок создания: 3 дня</span>
+                <strong class="formula-price">12 500 ₽</strong>
+              </div>
+              <button type="button" class="btn btn--gold" id="order-custom-btn">Заказать свой аромат</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Специальное предложение: Тестовый набор с пробниками -->
+    <section id="discovery" class="discovery">
+      <div class="container discovery__card anim-up">
+        <div class="discovery__media">
+          <div class="discovery-photo reveal-box">
+            <img src="assets/porcelain.jpg" alt="Коллекционный фарфор с цветочным рисунком и золотым ободком" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="discovery__body">
+          <p class="script-eyebrow">Знакомство с домом</p>
+          <h2 class="section-title">Тестовый набор с пробниками</h2>
+          <p class="discovery__desc">
+            Пять миниатюрных стеклянных фиолок по 2&nbsp;мл в&nbsp;шкатулке ручной работы. Внутри — три знаковых цветочных аромата дома, два редких эликсира на&nbsp;выбор и&nbsp;именная карта с&nbsp;привилегией 2&nbsp;500&nbsp;₽ на&nbsp;заказ полноразмерного флакона.
+          </p>
+
+          <ul class="discovery__list">
+            <li>5 стеклянных пробников с распылителем (по 2 мл)</li>
+            <li>Бумажные блоттеры с ботаническим описанием нот</li>
+            <li>Доставка в бархатном футляре по всей России</li>
+          </ul>
+
+          <div class="discovery__actions">
+            <div>
+              <span class="discovery__label">Стоимость набора</span>
+              <strong class="discovery__price">2 900 ₽</strong>
+            </div>
+            <button type="button" class="btn btn--dark" id="order-sample-btn">Заказать тестовый набор</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Атмосфера бутика: античность, ар-нуво, стекло, фарфор -->
+    <section id="atelier" class="atelier">
+      <div class="container">
+        <div class="section-head anim-up">
+          <div>
+            <p class="script-eyebrow">Пространство и детали</p>
+            <h2 class="section-title">Дух античности и ар-нуво</h2>
+          </div>
+          <p class="section-note">
+            Наш салон объединяет мраморную классику, плавные линии ар-нуво, коллекционный фарфор и&nbsp;винтажное стекло ручной огранки.
+          </p>
+        </div>
+
+        <div class="atelier-gallery">
+          <figure class="atelier-card anim-up" style="--delay: 0ms">
+            <div class="atelier-card__img atelier-card__img--tall reveal-box">
+              <img src="assets/interior-mucha.jpg" alt="Интерьер бутика в стиле ар-нуво с резными арками, росписью и мозаикой" loading="lazy" />
+            </div>
+            <figcaption>
+              <strong>Салон в стиле ар-нуво</strong>
+              <span>Резные деревянные арки, тёплый мрамор и мягкий свет для неспешной дегустации.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="atelier-card anim-up" style="--delay: 90ms">
+            <div class="atelier-card__img reveal-box">
+              <img src="assets/crystal-met.jpg" alt="Пара антикварных гранёных хрустальных флаконов с серебряными крышками" loading="lazy" />
+            </div>
+            <figcaption>
+              <strong>Винтажный хрусталь для разлива</strong>
+              <span>Тяжёлые гранёные флаконы и пипетки, сохраняющие чистоту натуральных масел.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="atelier-card anim-up" style="--delay: 180ms">
+            <div class="atelier-card__img reveal-box">
+              <img src="assets/crystal-czech.jpg" alt="Флакон из резного стекла с цветочным хрустальным стоппером" loading="lazy" />
+            </div>
+            <figcaption>
+              <strong>Фарфор, стекло и растения</strong>
+              <span>Подача ароматов в окружении живых цветов, фарфоровых чаш и редкой посуды.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма заказа и обратной связи -->
+    <section id="order" class="order-section">
+      <div class="container order-grid">
+        <div class="order-info anim-up">
+          <p class="script-eyebrow">Персональное обращение</p>
+          <h2 class="section-title">Оформить заказ или консультацию</h2>
+          <p class="order-info__text">
+            Оставьте контакты — главный парфюмер свяжется с вами в течение часа, уточнит детали разлива, поможет с выбором нот или отправит тестовый набор с пробниками.
+          </p>
+
+          <div class="order-contacts">
+            <div>
+              <span>Адрес салона</span>
+              <strong>г. Москва, пер. Сивцев Вражек, д. 14, стр. 2</strong>
+            </div>
+            <div>
+              <span>Телефон и мессенджеры</span>
+              <strong>+7 (495) 000-00-00 · atelier@fleur-antique.ru</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="order-form anim-up" style="--delay: 90ms" id="boutique-form">
+          <div class="form-field">
+            <label for="client-name">Ваше имя</label>
+            <input id="client-name" name="name" type="text" placeholder="Например, Анна" required />
+          </div>
+
+          <div class="form-field">
+            <label for="client-contact">Телефон или Telegram</label>
+            <input id="client-contact" name="contact" type="text" placeholder="+7 (999) 000-00-00 или @username" required />
+          </div>
+
+          <div class="form-field">
+            <label for="client-item">Выбранный формат или аромат</label>
+            <input id="client-item" name="item" type="text" value="Тестовый набор с пробниками (5 × 2 мл)" required />
+          </div>
+
+          <div class="form-field">
+            <label for="client-note">Пожелания по аромату</label>
+            <textarea id="client-note" name="note" rows="3" placeholder="Любимые цветы, желаемая стойкость, разлив или подарочная упаковка"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--dark btn--full">Заказать</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал с юридической информацией компании -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="brand__script brand__script--light">Флёр Антик</span>
+        <p class="footer__tagline">Бутик элитной женской парфюмерии, разлива и индивидуальных композиций.</p>
+      </div>
+
+      <div class="footer__legal">
+        <p class="footer__legal-title">Юридическая информация продавца</p>
+        <p>ООО «Ателье редкой парфюмерии «Флёр Антик»</p>
+        <p>ИНН 7704892314 · КПП 770401001 · ОГРН 1237700451982</p>
+        <p>Юридический и фактический адрес: 119019, г. Москва, пер. Сивцев Вражек, д. 14, стр. 2, пом. I</p>
+      </div>
+
+      <div class="footer__meta">
+        <a href="mailto:atelier@fleur-antique.ru">atelier@fleur-antique.ru</a>
+        <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+        <span class="footer__hours">Ежедневно, 11:00 — 21:00</span>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 ООО «Флёр Антик». Все права защищены.</span>
+      <div class="footer__bottom-right">
+        <span>made by Justiura</span>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
